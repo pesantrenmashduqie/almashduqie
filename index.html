@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesantren Al-Qur'an Al-Mashduqie, Telang, Bangkalan</title>
+    <meta name="description" content="Pesantren Al-Qur'an Al-Mashduqie di Telang, Kamal, Bangkalan. Program tahfidz untuk santri TK, SD, SMP, SMA, dan mahasiswa. Pendaftaran santri baru 2026/2027.">
+    <meta name="theme-color" content="#0B3A2A">
+
+    <!-- Pratinjau saat tautan dibagikan. Setelah web punya alamat, ganti content og:image dengan alamat lengkap. -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Pesantren Al-Qur'an Al-Mashduqie">
+    <meta property="og:description" content="Tumbuh bersama Al-Qur'an, dari TK sampai kuliah. Telang, Kamal, Bangkalan.">
+    <meta property="og:image" content="assets/img/bagikan.jpg">
+
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/logo.png">
+
+    <!-- Bootstrap 5.3 dan Font Awesome 6 disimpan lokal, jadi web tetap jalan tanpa internet -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/solid.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/brands.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Efek kaca dan animasi. Hapus dua baris animasi (di sini dan di bawah) kalau ingin versi tanpa gerak -->
+    <link rel="stylesheet" href="animasi.css">
+    <script>
+        /* Animasi menyala kecuali pengunjung memilih "kurangi gerakan" di perangkat atau di web ini */
+        (function () {
+            var mati = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            try { var pilih = localStorage.getItem("gerak"); if (pilih) mati = pilih === "mati"; } catch (e) {}
+            if (!mati) document.documentElement.classList.add("gerak");
+        })();
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Pesantren Al-Qur'an Al-Mashduqie",
+        "foundingDate": "2013",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Drs. KH. Mashduqie Fadly No. 1-2, Telang",
+            "addressLocality": "Kamal, Bangkalan",
+            "addressRegion": "Jawa Timur",
+            "postalCode": "69152",
+            "addressCountry": "ID"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": -7.1256976, "longitude": 112.7296527 },
+        "sameAs": ["https://www.instagram.com/pa_almashduqie/"]
+    }
+    </script>
+</head>
+<body>
+
+    <a class="lewati" href="#konten">Langsung ke isi</a>
+
+    <!-- ==================================================
+         [1] BILAH PENGUMUMAN
+         ================================================== -->
+    <div class="top-bar" id="topBar">
+        <div class="container-xl d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <a href="#psb" class="top-bar-psb" id="topBarPsb">Pendaftaran santri baru <span data-ta>2026/2027</span> sedang dibuka</a>
+            <div class="d-none d-lg-flex gap-4">
+                <a href="https://wa.me/6282131594960" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Putra 0821-3159-4960</a>
+                <a href="https://wa.me/6281232641070" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Putri 0812-3264-1070</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================================================
+         [2] NAVBAR
+         ================================================== -->
+    <nav id="mainNavbar" class="navbar navbar-expand-xl sticky-top" aria-label="Menu utama">
+        <div class="container-xl">
+            <a class="navbar-brand" href="#beranda">
+                <img src="assets/img/logo-kecil.png" width="52" height="52" alt="">
+                <span>
+                    <span class="brand-title">Al-Mashduqie</span>
+                    <span class="brand-subtitle">Pesantren Al-Qur'an</span>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Buka menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#lembaga" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lembaga</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#lembaga" data-jenjang="pesantren">Pesantren Al-Qur'an</a></li>
+                            <li><a class="dropdown-item" href="#lembaga" data-jenjang="tk">TK Al-Mashduqie</a></li>
+                            <li><a class="dropdown-item" href="#lembaga" data-jenjang="sd">SDI Al-Mashduqie</a></li>
+                            <li><a class="dropdown-item" href="#lembaga" data-jenjang="smp">SMP Tahfidz</a></li>
+                            <li><a class="dropdown-item" href="#lembaga" data-jenjang="sma">SMA Unggulan</a></li>
+                            <li><a class="dropdown-item" href="#lembaga" data-jenjang="mahasiswa">Santri mahasiswa</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#profil" role="button" data-bs-toggle="dropdown" aria-expanded="false">Profil</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#profil">Pengasuh dan sejarah</a></li>
+                            <li><a class="dropdown-item" href="#visi-misi">Visi dan misi</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#kehidupan-santri">Keseharian</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#berita">Berita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+                <a class="btn btn-nipis" href="#psb">Daftar santri</a>
+            </div>
+        </div>
+        <div class="kemajuan" aria-hidden="true"></div>
+    </nav>
+
+    <main id="konten">
+
+    <!-- ==================================================
+         [3] HERO
+         ================================================== -->
+    <header id="beranda" class="hero">
+        <picture class="hero-foto">
+            <source media="(max-width: 767px)" srcset="assets/img/hero-gedung-hp.webp">
+            <img src="assets/img/hero-gedung.webp" width="1920" height="1080" alt="Siswa berbaris di halaman gedung Al-Mashduqie pada pagi hari" fetchpriority="high">
+        </picture>
+        <canvas class="hero-bintang" aria-hidden="true"></canvas>
+        <div class="container-xl hero-isi">
+            <h1>Tumbuh bersama Al-Qur'an, dari TK sampai kuliah</h1>
+            <p>Pesantren Al-Qur'an Al-Mashduqie berada di Telang, Bangkalan, dekat kampus Universitas Trunojoyo Madura. Santri menghafal langsung bersama pengasuh, sambil sekolah atau kuliah.</p>
+            <div class="hero-aksi">
+                <a class="btn btn-nipis btn-besar" href="#psb">Daftar santri baru</a>
+                <a class="btn btn-garis-putih btn-besar" href="assets/brosur-psb-al-mashduqie.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Unduh brosur</a>
+            </div>
+        </div>
+
+        <!-- [4] FAKTA SINGKAT, panel kaca di atas foto -->
+        <section class="fakta" aria-label="Fakta singkat">
+            <div class="container-xl">
+                <dl class="fakta-baris">
+                    <div><dt>Berdiri 2013</dt><dd>Bermula dari asrama tiga lantai untuk mahasiswi.</dd></div>
+                    <div><dt>4 sekolah</dt><dd>TK, SDI, SMP Tahfidz, dan SMA Unggulan.</dd></div>
+                    <div><dt>5.000 m²</dt><dd>Luas lahan sekarang, dengan gedung empat lantai.</dd></div>
+                    <div><dt>Juz 30</dt><dd>Hafalan wajib bagi santri di luar program tahfidz.</dd></div>
+                </dl>
+            </div>
+        </section>
+    </header>
+
+
+    <!-- ==================================================
+         [5] LEMBAGA PENDIDIKAN
+         ================================================== -->
+    <section id="lembaga" class="bagian">
+        <div class="container-xl">
+            <div class="tangga-kepala">
+                <h2>Satu lingkungan, lima anak tangga</h2>
+                <p>Anak bisa mulai dari TK dan terus belajar di tempat yang sama sampai kuliah. Pilih satu jenjang untuk melihat program dan ketentuannya.</p>
+            </div>
+
+            <div class="tangga-bingkai">
+            <svg class="tangga-bintang" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-11 2.6-3.6 10.5-3.4 4.2 1.4 6.5 8.9 0 4.4-6.5 8.9-4.2 1.4-10.5-3.4-2.6-3.6Z"/></svg>
+            <ol class="tangga">
+                <li>
+                    <button type="button" data-jenjang="tk">
+                        <img src="assets/img/tk.webp" alt="Anak TK bernyanyi bersama ustadzah" loading="lazy">
+                        <span class="tangga-teks"><strong>TK</strong><span>Bermain, bernyanyi, dan belajar berdoa</span><em>Lihat detail</em></span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" data-jenjang="sd">
+                        <img src="assets/img/sd.webp" alt="Siswa SDI saat upacara" loading="lazy">
+                        <span class="tangga-teks"><strong>SDI</strong><span>Sekolah sehari penuh, lima hari sepekan</span><em>Lihat detail</em></span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" data-jenjang="smp">
+                        <img src="assets/img/smp.webp" alt="Siswa SMP Tahfidz di kelas" loading="lazy">
+                        <span class="tangga-teks"><strong>SMP Tahfidz</strong><span>Sekolah berasrama dengan program hafalan</span><em>Lihat detail</em></span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" data-jenjang="sma">
+                        <img src="assets/img/sma.webp" alt="Siswa SMA mengerjakan soal di papan tulis" loading="lazy">
+                        <span class="tangga-teks"><strong>SMA Unggulan</strong><span>Pelajaran umum, halaqoh, dan diniyah</span><em>Lihat detail</em></span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" data-jenjang="mahasiswa">
+                        <img src="assets/img/halaqoh-putra.webp" alt="Santri mahasiswa membaca Al-Qur'an bersama" loading="lazy">
+                        <span class="tangga-teks"><strong>Mahasiswa</strong><span>Kuliah siang hari, mengaji setiap hari</span><em>Lihat detail</em></span>
+                    </button>
+                </li>
+            </ol>
+            </div>
+
+            <div class="pesantren-panel">
+                <img src="assets/img/mengaji.webp" alt="Santri putra membaca Al-Qur'an dengan pengeras suara" loading="lazy">
+                <div>
+                    <h3>Yang menyatukan semuanya: Al-Qur'an</h3>
+                    <p>Santri menyetorkan hafalan kepada Bu Nyai setiap ba'da Subuh, murojaah setiap hari, dan khatam bersama setiap bulan. Pada malam hari mereka mengaji kitab dan mengikuti sekolah diniyah.</p>
+                    <button type="button" class="btn btn-hijau" data-jenjang="pesantren">Lihat program pesantren</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [6] PROFIL, PENGASUH, VISI & MISI
+         ================================================== -->
+    <section id="profil" class="bagian bagian-lembut">
+        <svg class="roset" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+        <div class="container-xl">
+            <div class="row g-4 g-lg-5 align-items-center">
+                <div class="col-lg-6">
+                    <figure class="pengasuh">
+                        <img src="assets/img/pengasuh.webp" width="1211" height="908" alt="Dr. KH. Ahmad Agus Ramdlany dan Nyai Hj. Khoirunnisa" loading="lazy">
+                        <figcaption>
+                            <span><strong>Dr. KH. Ahmad Agus Ramdlany, S.H., M.H.</strong>Pendiri dan pengasuh putra</span>
+                            <span><strong>Nyai Hj. Khoirunnisa Al-Hafidzoh</strong>Pendiri dan pengasuh putri</span>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-6">
+                    <h2>Dari satu asrama menjadi mercusuar Al-Qur'an</h2>
+                    <p>Pesantren ini dirintis KH. Ahmad Agus Ramdlany bersama Nyai Khoirunnisa pada pertengahan 2013. Keduanya ingin membantu mahasiswa di sekitar kampus memperbaiki bacaan dan hafalan Al-Qur'an.</p>
+                    <p>Awalnya hanya ada gedung tiga lantai di atas tanah 200 m² yang dihuni mahasiswi. Sekarang lahannya 5.000 m², dengan asrama putra dan putri serta sekolah dari TK sampai SMA.</p>
+                    <p>Cita-citanya tetap sama: menjadi mercusuar Al-Qur'an bagi mahasiswa dan masyarakat di sekitar kampus.</p>
+                </div>
+            </div>
+
+            <div id="visi-misi" class="visi-misi">
+                <div>
+                    <h3>Visi</h3>
+                    <p class="visi">Menjadi lembaga yang berkualitas dan mencetak generasi masa depan yang berilmu dan berakhlakul karimah serta siap guna dan berpengaruh dalam iqomatuddin.</p>
+                </div>
+                <div>
+                    <h3>Misi</h3>
+                    <ul class="misi">
+                        <li>Menyelenggarakan pendidikan Islam yang berdasarkan Al-Qur'an dan As-Sunnah.</li>
+                        <li>Mengembangkan semangat belajar, menghafal Al-Qur'an, dan mengamalkannya.</li>
+                        <li>Memberikan dasar, arah, dan pedoman serta berakhlakul karimah dalam kehidupan sehari-hari.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [7] KESEHARIAN SANTRI (isi dari data.js)
+         ================================================== -->
+    <section id="kehidupan-santri" class="hari">
+        <div class="hari-rel" id="hariRel"><div class="hari-layar" id="hariLayar">
+        <div class="langit" aria-hidden="true">
+            <i class="langit-subuh"></i><i class="langit-siang"></i><i class="langit-maghrib"></i><i class="langit-isya"></i><i class="langit-malam"></i>
+            <div class="bintang-malam"></div>
+            <b class="matahari"></b><b class="bulan"></b>
+            <div class="awan"><s></s><s></s><s></s></div>
+            <svg class="siluet" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice"></svg>
+        </div>
+        <div class="container-xl hari-isi">
+            <h2>Sehari di pondok</h2>
+            <p class="pengantar">Hari santri mengikuti waktu salat. Gulir pelan atau pilih waktunya, dan lihat langitnya ikut berganti.</p>
+
+            <div class="sehari">
+                <div class="sehari-waktu" id="sehariTab" role="tablist" aria-label="Waktu kegiatan"></div>
+                <div class="tab-content sehari-isi" id="sehariIsi"></div>
+            </div>
+        </div>
+        </div></div>
+
+        <div class="container-xl hari-kaki">
+
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-7">
+                    <h3>Kajian kitab setiap pekan</h3>
+                    <ul class="kajian" id="daftarKajian"></ul>
+                </div>
+                <div class="col-lg-5">
+                    <h3>Kegiatan dan ekstrakurikuler</h3>
+                    <ul class="ekskul">
+                        <li>Salat berjamaah</li><li>Halaqoh Al-Qur'an</li><li>Istighosah</li><li>Tahlil</li><li>Diba'</li><li>Kajian tematik</li><li>Sekolah diniyah</li>
+                        <li class="pilihan">English Club</li><li class="pilihan">Bahasa Arab</li><li class="pilihan">Hadrah</li><li class="pilihan">Kelas media</li>
+                    </ul>
+                    <p class="catatan">Empat yang berwarna hijau adalah ekstrakurikuler pilihan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [8] GALERI (isi dari data.js)
+         ================================================== -->
+    <section id="galeri" class="bagian bagian-gelap">
+        <div class="cahaya" aria-hidden="true"><i></i><i></i></div>
+        <div class="container-xl">
+            <div class="galeri-kepala">
+                <h2>Suasana pesantren</h2>
+                <div class="saring" id="galleryFilters" role="group" aria-label="Saring foto">
+                    <button type="button" class="active" data-filter="all" aria-pressed="true">Semua</button>
+                    <button type="button" data-filter="mengaji" aria-pressed="false">Mengaji</button>
+                    <button type="button" data-filter="sekolah" aria-pressed="false">Sekolah</button>
+                    <button type="button" data-filter="fasilitas" aria-pressed="false">Fasilitas</button>
+                    <button type="button" data-filter="acara" aria-pressed="false">Acara</button>
+                </div>
+            </div>
+            <div class="galeri" id="galeriGrid"></div>
+            <div class="galeri-kaki">
+                <p>Fasilitas pondok: kamar dengan kasur, bantal, dan lemari, kamar mandi, musala, dapur umum, TV dan kipas umum, parkiran, serta Wi-Fi di setiap lantai.</p>
+                <button type="button" class="btn btn-garis-putih" id="galeriSemua">Lihat semua foto</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [9] PENDAFTARAN SANTRI BARU
+         ================================================== -->
+    <section id="psb" class="bagian">
+        <div class="cahaya cahaya-terang" aria-hidden="true"><i></i><i></i></div>
+        <div class="container-xl">
+            <div class="row g-4 g-xl-5">
+                <div class="col-lg-5">
+                    <h2>Pendaftaran santri baru <span data-ta>2026/2027</span></h2>
+                    <p>Isi formulir di halaman ini, atau hubungi admin putra dan putri lewat WhatsApp.</p>
+
+                    <ol class="alur">
+                        <li><strong>Isi formulir</strong> dan kirim datanya ke admin.</li>
+                        <li><strong>Serahkan berkas</strong> dan biaya administrasi ke kantor pesantren.</li>
+                        <li><strong>Ikuti MATSABA</strong>, masa ta'aruf santri baru.</li>
+                    </ol>
+
+                    <h3>Biaya santri mukim</h3>
+                    <table class="biaya">
+                        <tbody>
+                            <tr><th scope="row">Administrasi</th><td>Rp200.000</td></tr>
+                            <tr><th scope="row">Syahriah per semester</th><td>Rp1.200.000</td></tr>
+                            <tr><th scope="row">Almamater</th><td>Rp200.000</td></tr>
+                        </tbody>
+                        <tfoot><tr><th scope="row">Total awal masuk</th><td>Rp1.600.000</td></tr></tfoot>
+                    </table>
+                    <p class="catatan">Biaya sekolah TK, SDI, SMP, dan SMA ditanyakan ke admin.</p>
+
+                    <h3>Berkas yang disiapkan</h3>
+                    <ul class="berkas">
+                        <li>Fotokopi ijazah yang sudah dilegalisir, 2 lembar</li>
+                        <li>Fotokopi akta lahir dan kartu keluarga, 2 lembar</li>
+                        <li>Fotokopi KTP orang tua atau wali, 2 lembar</li>
+                        <li>Pas foto berwarna 3x4, 4 lembar</li>
+                        <li>Surat pernyataan orang tua dan materai 10.000</li>
+                        <li>Surat keterangan sehat</li>
+                    </ul>
+                    <a class="btn btn-garis-hijau" href="assets/brosur-psb-al-mashduqie.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Unduh brosur (PDF)</a>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="kartu-form" id="kartuForm">
+                        <!-- Muncul kalau pendaftaran ditutup -->
+                        <div id="psbTutup" hidden>
+                            <h3>Pendaftaran sedang ditutup</h3>
+                            <p>Hubungi admin untuk menanyakan jadwal pendaftaran berikutnya.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a class="btn btn-hijau" href="https://wa.me/6282131594960" target="_blank" rel="noopener">Tanya admin putra</a>
+                                <a class="btn btn-hijau" href="https://wa.me/6281232641070" target="_blank" rel="noopener">Tanya admin putri</a>
+                            </div>
+                        </div>
+
+                        <form id="formPsb" novalidate>
+                            <h3>Formulir pendaftaran</h3>
+                            <p class="catatan">Kolom bertanda <span class="wajib">*</span> wajib diisi.</p>
+                            <div class="alert alert-danger" id="formGalat" role="alert" hidden></div>
+
+                            <fieldset>
+                                <legend>Calon santri</legend>
+                                <div class="row g-3">
+                                    <div class="col-12">
+                                        <label class="form-label" for="fNama">Nama lengkap <span class="wajib">*</span></label>
+                                        <input class="form-control" id="fNama" name="nama" type="text" required minlength="3" maxlength="100" autocomplete="off">
+                                        <div class="invalid-feedback">Tulis nama lengkap calon santri, minimal 3 huruf.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <span class="form-label d-block" id="labelJk">Pendaftar <span class="wajib">*</span></span>
+                                        <div class="pilih-dua" role="radiogroup" aria-labelledby="labelJk">
+                                            <input type="radio" class="btn-check" name="jk" id="jkPutra" value="putra" required>
+                                            <label for="jkPutra">Santri putra</label>
+                                            <input type="radio" class="btn-check" name="jk" id="jkPutri" value="putri" required>
+                                            <label for="jkPutri">Santri putri</label>
+                                        </div>
+                                        <div class="invalid-feedback" id="galatJk">Pilih santri putra atau putri.</div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="fTempat">Tempat lahir <span class="wajib">*</span></label>
+                                        <input class="form-control" id="fTempat" name="tempat_lahir" type="text" required minlength="2" maxlength="60" autocomplete="off">
+                                        <div class="invalid-feedback">Tulis kota atau kabupaten tempat lahir.</div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="fTgl">Tanggal lahir <span class="wajib">*</span></label>
+                                        <input class="form-control" id="fTgl" name="tgl_lahir" type="date" required>
+                                        <div class="invalid-feedback">Pilih tanggal lahir yang benar.</div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="fProgram">Mendaftar ke <span class="wajib">*</span></label>
+                                        <select class="form-select" id="fProgram" name="program" required>
+                                            <option value="">Pilih jenjang</option>
+                                            <option>TK Al-Mashduqie</option>
+                                            <option>SDI Al-Mashduqie</option>
+                                            <option>SMP Tahfidz Al-Mashduqie</option>
+                                            <option>SMA Unggulan Al-Mashduqie</option>
+                                            <option>Santri mukim (mahasiswa)</option>
+                                            <option>Santri mukim (umum)</option>
+                                        </select>
+                                        <div class="invalid-feedback">Pilih jenjang yang dituju.</div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="fMukim">Tempat tinggal <span class="wajib">*</span></label>
+                                        <select class="form-select" id="fMukim" name="mukim" required>
+                                            <option value="">Pilih</option>
+                                            <option value="ya">Tinggal di asrama</option>
+                                            <option value="tidak">Pulang harian</option>
+                                        </select>
+                                        <div class="invalid-feedback">Pilih tinggal di asrama atau pulang harian.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label" for="fAsal">Sekolah asal atau kampus</label>
+                                        <input class="form-control" id="fAsal" name="asal_sekolah" type="text" maxlength="120" autocomplete="off">
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Orang tua atau wali</legend>
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="fWali">Nama <span class="wajib">*</span></label>
+                                        <input class="form-control" id="fWali" name="nama_wali" type="text" required minlength="3" maxlength="100" autocomplete="name">
+                                        <div class="invalid-feedback">Tulis nama orang tua atau wali.</div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="fWa">Nomor WhatsApp <span class="wajib">*</span></label>
+                                        <input class="form-control" id="fWa" name="wa_wali" type="tel" inputmode="tel" required placeholder="08xx xxxx xxxx" maxlength="20" autocomplete="tel">
+                                        <div class="invalid-feedback">Tulis nomor WhatsApp aktif, misalnya 0812 3456 7890.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label" for="fAlamat">Alamat <span class="wajib">*</span></label>
+                                        <textarea class="form-control" id="fAlamat" name="alamat" rows="2" required minlength="8" maxlength="300" autocomplete="street-address"></textarea>
+                                        <div class="invalid-feedback">Tulis alamat, minimal nama desa dan kecamatan.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label" for="fCatatan">Pertanyaan atau catatan</label>
+                                        <textarea class="form-control" id="fCatatan" name="catatan" rows="2" maxlength="500"></textarea>
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <!-- Jebakan robot: manusia tidak melihat kolom ini -->
+                            <div class="jebakan" aria-hidden="true"><label>Situs web <input type="text" name="situs" tabindex="-1" autocomplete="off"></label></div>
+
+                            <div class="form-check mt-3">
+                                <input class="form-check-input" type="checkbox" id="fSetuju" name="setuju" required>
+                                <label class="form-check-label" for="fSetuju">Data ini benar, dan saya setuju data dipakai pesantren untuk keperluan pendaftaran.&nbsp;<span class="wajib">*</span></label>
+                                <div class="invalid-feedback">Centang persetujuan sebelum mengirim.</div>
+                            </div>
+
+                            <button type="submit" class="btn btn-hijau btn-besar w-100 mt-4" id="btnKirim">Kirim pendaftaran</button>
+                            <p class="cek-status-ajakan" id="ajakanCek" hidden>Sudah pernah mendaftar? <button type="button" class="tautan" data-bs-toggle="modal" data-bs-target="#modalCek">Cek status pendaftaran</button></p>
+                        </form>
+
+                        <!-- Hasil setelah formulir dikirim -->
+                        <div id="hasilPsb" tabindex="-1" hidden>
+                            <h3 id="hasilJudul"></h3>
+                            <p id="hasilPesan"></p>
+                            <div id="buktiDaftar" class="bukti">
+                                <div class="bukti-kepala">
+                                    <img src="assets/img/logo-kecil.png" width="56" height="56" alt="">
+                                    <div><strong>Bukti pendaftaran santri baru</strong><span>Pesantren Al-Qur'an Al-Mashduqie, <span data-ta>2026/2027</span></span></div>
+                                </div>
+                                <p class="bukti-nomor" id="buktiNomor" hidden>Nomor pendaftaran <strong></strong></p>
+                                <dl id="buktiData"></dl>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+                                <a class="btn btn-hijau btn-besar" id="btnWaDaftar" href="#" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> <span>Kirim ke WhatsApp admin</span></a>
+                                <button type="button" class="btn btn-garis-hijau btn-besar" id="btnCetak">Cetak bukti</button>
+                                <button type="button" class="btn btn-polos btn-besar" id="btnDaftarLagi">Daftarkan santri lain</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [10] PRESTASI & TESTIMONI (tampil kalau data.js diisi)
+         ================================================== -->
+    <section id="prestasi" class="bagian bagian-lembut" hidden>
+        <div class="container-xl">
+            <div id="blokPrestasi" hidden>
+                <h2>Prestasi santri</h2>
+                <div class="row g-4 mt-1" id="daftarPrestasi"></div>
+            </div>
+            <div id="blokTestimoni" class="mt-5" hidden>
+                <h2>Kata wali dan alumni</h2>
+                <div class="row g-4 mt-1" id="daftarTestimoni"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [11] BERITA (isi dari server atau data.js)
+         ================================================== -->
+    <section id="berita" class="bagian bagian-lembut">
+        <div class="container-xl">
+            <h2>Kabar pondok</h2>
+            <div class="berita" id="daftarBerita"></div>
+            <button type="button" class="btn btn-garis-hijau mt-4" id="beritaSemua" aria-expanded="false">Lihat semua kabar</button>
+        </div>
+    </section>
+
+    <!-- ==================================================
+         [12] PERTANYAAN UMUM (isi dari data.js)
+         ================================================== -->
+    <section id="faq" class="bagian">
+        <div class="container-xl">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-4">
+                    <h2>Yang sering ditanyakan</h2>
+                    <p>Belum ketemu jawabannya? Admin siap membantu lewat WhatsApp.</p>
+                    <button type="button" class="btn btn-garis-hijau" data-buka-wa>Tanya admin</button>
+                </div>
+                <div class="col-lg-8"><div class="accordion accordion-flush" id="accordionFAQ"></div></div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ==================================================
+         [13] KONTAK & FOOTER
+         ================================================== -->
+    <footer id="kontak" class="kaki">
+        <div class="kaki-foto" aria-hidden="true"><img src="assets/img/gedung-malam.webp" alt="" loading="lazy"><div class="bintang-malam"></div></div>
+        <div class="container-xl">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-5"><div class="kontak-kaca">
+                    <h2>Datang dan lihat langsung</h2>
+                    <address>
+                        Jl. Drs. KH. Mashduqie Fadly No. 1-2, Telang Timur, Telang, Kec. Kamal, Kab. Bangkalan, Jawa Timur 69152
+                    </address>
+                    <ul class="kontak-daftar">
+                        <li><span>Santri putra (Badrud)</span><a href="https://wa.me/6282131594960" target="_blank" rel="noopener">0821-3159-4960</a></li>
+                        <li><span>Santri putri (Icha)</span><a href="https://wa.me/6281232641070" target="_blank" rel="noopener">0812-3264-1070</a></li>
+                        <li><span>SMP Tahfidz</span><a href="https://wa.me/6285346990864" target="_blank" rel="noopener">0853-4699-0864</a></li>
+                        <li><span>Kantor yayasan</span><a href="tel:+6285230800527">0852-3080-0527</a></li>
+                    </ul>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a class="btn btn-nipis" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.1256976,112.7296527" target="_blank" rel="noopener">Petunjuk arah</a>
+                        <a class="btn btn-garis-putih" href="https://maps.app.goo.gl/E48WwVQjNrRFpuKu9" target="_blank" rel="noopener">Ulasan di Google Maps</a>
+                    </div>
+                </div></div>
+                <div class="col-lg-7">
+                    <div class="peta">
+                        <iframe title="Peta lokasi Pesantren Al-Qur'an Al-Mashduqie" src="https://maps.google.com/maps?q=-7.1256976,112.7296527&amp;hl=id&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kaki-bawah">
+                <div class="kaki-merek">
+                    <img src="assets/img/logo-kecil.png" width="56" height="56" alt="">
+                    <p><span lang="ar" dir="rtl">معهد القرآن المصدوقي</span>Yayasan Pesantren Al-Qur'an Al-Mashduqie</p>
+                </div>
+                <nav aria-label="Media sosial">
+                    <a href="https://www.instagram.com/pa_almashduqie/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> Pesantren</a>
+                    <a href="https://www.instagram.com/smptahfidz_almashduqie/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> SMP Tahfidz</a>
+                    <a href="https://www.instagram.com/sma.unggulan_almashduqie/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> SMA Unggulan</a>
+                    <a href="https://www.youtube.com/results?search_query=Pesantren+Al-Qur%27an+Al-Mashduqie" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> YouTube</a>
+                </nav>
+                <p class="hak">&copy; <span id="tahunIni">2026</span> Pesantren Al-Qur'an Al-Mashduqie <button type="button" class="tombol-gerak" id="tombolGerak" hidden></button></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================================================
+         TOMBOL WHATSAPP MENGAMBANG
+         ================================================== -->
+    <div class="wa-widget-container">
+        <div class="wa-popup" id="waPopup" role="dialog" aria-label="Pilih admin WhatsApp" hidden>
+            <div class="wa-popup-header">
+                <strong>Tanya admin lewat WhatsApp</strong>
+                <button type="button" class="btn-close btn-close-white" id="waCloseBtn" aria-label="Tutup"></button>
+            </div>
+            <a href="https://wa.me/6282131594960?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20pendaftaran%20santri%20putra%20Al-Mashduqie." target="_blank" rel="noopener" class="wa-option"><strong>Santri putra</strong><span>Badrud, 0821-3159-4960</span></a>
+            <a href="https://wa.me/6281232641070?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20pendaftaran%20santri%20putri%20Al-Mashduqie." target="_blank" rel="noopener" class="wa-option"><strong>Santri putri</strong><span>Icha, 0812-3264-1070</span></a>
+            <a href="https://wa.me/6285346990864?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Tahfidz%20Al-Mashduqie." target="_blank" rel="noopener" class="wa-option"><strong>SMP Tahfidz</strong><span>0853-4699-0864</span></a>
+        </div>
+        <button type="button" class="wa-float-btn" id="waToggleBtn" aria-expanded="false" aria-controls="waPopup">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> <span>Tanya admin</span>
+        </button>
+    </div>
+
+    <!-- ==================================================
+         JENDELA (MODAL)
+         ================================================== -->
+
+    <!-- Detail lembaga -->
+    <div class="modal fade" id="modalJenjang" tabindex="-1" aria-labelledby="mjTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div><h2 class="modal-title" id="mjTitle"></h2><p id="mjBadge"></p></div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="mjDesc"></p>
+                    <div class="row g-4">
+                        <div class="col-md-6"><h3>Program</h3><ul class="daftar-centang" id="mjProgram"></ul></div>
+                        <div class="col-md-6"><h3>Ketentuan</h3><ul class="daftar-titik" id="mjKetentuan"></ul></div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" id="mjWaLink" target="_blank" rel="noopener" class="btn btn-garis-hijau"><i class="fab fa-whatsapp" aria-hidden="true"></i> Tanya admin</a>
+                    <button type="button" class="btn btn-hijau" id="mjDaftar">Daftar jenjang ini</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Foto galeri -->
+    <div class="modal fade" id="modalLightbox" tabindex="-1" aria-labelledby="lbTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content lightbox">
+                <button type="button" class="btn-close btn-close-white lightbox-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                <button type="button" class="lb-nav lb-sebelum" id="lbSebelum" aria-label="Foto sebelumnya"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <button type="button" class="lb-nav lb-sesudah" id="lbSesudah" aria-label="Foto berikutnya"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                <img src="data:," id="lbImg" alt="">
+                <div class="lightbox-ket"><h2 id="lbTitle"></h2><p id="lbDesc"></p><span id="lbHitung" aria-live="polite"></span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail berita -->
+    <div class="modal fade" id="modalBerita" tabindex="-1" aria-labelledby="mbTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+            <div class="modal-content">
+                <div class="modal-body p-0">
+                    <button type="button" class="btn-close btn-close-white lightbox-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    <img src="data:," id="mbImg" alt="" class="mb-foto">
+                    <div class="p-4 p-lg-5">
+                        <p class="berita-meta" id="mbMeta"></p>
+                        <h2 id="mbTitle"></h2>
+                        <div id="mbContent"></div>
+                        <a href="#" id="mbTautan" target="_blank" rel="noopener" class="btn btn-garis-hijau mt-2" hidden>Lihat di Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cek status pendaftaran (butuh server) -->
+    <div class="modal fade" id="modalCek" tabindex="-1" aria-labelledby="cekJudul" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="cekJudul">Cek status pendaftaran</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <form class="modal-body" id="formCek" novalidate>
+                    <label class="form-label" for="cNomor">Nomor pendaftaran</label>
+                    <input class="form-control mb-3" id="cNomor" name="nomor" required maxlength="20" placeholder="PSB26-0001-ABC" autocomplete="off" autocapitalize="characters">
+                    <label class="form-label" for="cWa">4 angka terakhir nomor WhatsApp wali</label>
+                    <input class="form-control mb-3" id="cWa" name="wa4" required inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off">
+                    <button type="submit" class="btn btn-hijau w-100">Cek status</button>
+                    <div id="hasilCek" class="hasil-cek" role="status" hidden></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="animasi.js" onerror="document.documentElement.classList.remove('gerak')"></script>
+</body>
+</html>
